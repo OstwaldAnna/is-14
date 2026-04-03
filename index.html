@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Решение задание по js</title>
+</head>
+
+<body>
+    <h1>Задание по JS</h1>
+    <div class="task-list" id="taskNav"></div>
+
+    <!-- ============ ЗАДАНИЕ 1: Визитка ============ -->
+    <div class="task" id="task1">
+        <h2>1. Визитка</h2>
+        <div class="contetnt">
+            <p><strong>Имя:</strong>Алексей</p>
+            <button id="showContactBtn">Показать email</button>
+            <p id="contact" class="hidden">alex@example.com</p>
+        </div>
+    </div>
+
+    <!-- ============ ЗАДАНИЕ 2: Счётчик кликов ============ -->
+    <div class="task" id="task2">
+        <h2>2. Счетчик кликов</h2>
+        <button id="clickBtn">Нажми меня</button>
+        <button id="resetBtn">Сброс</button>
+        <p>Кликов:<span id="counter">0</span></p>
+    </div>
+
+    <!-- ============ ЗАДАНИЕ 3: Генератор цитат ============ -->
+    <div class="task" id="task3">
+        <h2>3. Генератор цитат</h2>
+        <div class="content">
+            <blockquote id="quote">Нажмите "Новая цитата"</blockquote>
+            <button id="newQuoteBtn">Новая цитата</button>
+        </div>
+    </div>
+
+    <!-- ============ ЗАДАНИЕ 4: To-Do List (только добавление) ============ -->
+    <div class="task" id="task4">
+        <h2>4. To-Do List (добавление)</h2>
+        <div class="content">
+            <input type="text" id="taskInput" placeholder="Новая задача">
+            <button id="addTaskBtn">Добавить</button>
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+
+    <!-- ============ ЗАДАНИЕ 5: To-Do List (с удалением) ============ -->
+    <div class="task" id="task5">
+        <h2>5. To-Do List (с удалением)</h2>
+        <div class="content">
+            <!-- Отдельное поле и список, чтобы не мешать с Заданием 4 -->
+            <input type="text" id="taskInput5" placeholder="Новая задача">
+            <button id="addTaskBtn5">Добавить</button>
+            <ul id="taskList5"></ul>
+        </div>
+    </div>
+
+    <!-- ============ ЗАДАНИЕ 6: Калькулятор ============ -->
+    <div class="task" id="task6">
+        <h2>6. Калькулятор</h2>
+        <div class="content"></div>
+        <input type="number" id="num1" placeholder="Число 1">
+
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">−</option>
+            <option value="*">×</option>
+            <option value="/">÷</option>
+        </select>
+        <input type="number" id="num2" placeholder="Число 2">
+        <button id="calcBtn">Вычислить</button>
+        <p id="calcResult"></p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
